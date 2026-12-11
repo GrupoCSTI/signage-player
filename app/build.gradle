@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.signage.player'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.signage.player'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // Dirección pública del reproductor (tu dominio de ngrok), sin "/" al final
+        buildConfigField 'String', 'SERVER_URL', '"https://coyness-underrate-cilantro.ngrok-free.dev"'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
